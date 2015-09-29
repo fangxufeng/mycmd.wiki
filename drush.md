@@ -21,5 +21,8 @@ C:\Program Files (x86)\windrush\vendor\drush\drush；C:\Program Files (x86)\wind
          * GZip: http://gnuwin32.sourceforge.net/packages/gzip.htm
          * WGet: http://gnuwin32.sourceforge.net/packages/wget.htm
        修改环境变量，增加路径 C:\Program Files (x86)\GnuWin32\bin
-  
+**资料参考**
+ 1. https://vikrantblog.wordpress.com/2015/03/24/installing-drush-7-on-windows/
+ 1. http://drupalchina.cn/node/5599
+ 1. http://docs.drush.org/en/master/install/
     
