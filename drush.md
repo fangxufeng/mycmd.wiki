@@ -25,4 +25,5 @@ C:\Program Files (x86)\windrush\vendor\drush\drush；C:\Program Files (x86)\wind
  1. https://vikrantblog.wordpress.com/2015/03/24/installing-drush-7-on-windows/
  1. http://drupalchina.cn/node/5599
  1. http://docs.drush.org/en/master/install/
+ 1. https://www.drupal.org/node/594744
     
