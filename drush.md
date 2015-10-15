@@ -13,7 +13,7 @@ drush fr feature名 （revert feature）
 [Windows Zip Package](https://github.com/drush-ops/drush/releases/download/7.0.0/windows-7.0.0.zip)  
 配置系统环境变量path；
 C:\Program Files (x86)\windrush\vendor\drush\drush；C:\Program Files (x86)\windrush\tools\bin    
-**注意** 还需天津php和mysql的环境变量，如C:\xampp\php；C:\xampp\mysql\bin；  
+**注意** 还需添加php和mysql的环境变量，如C:\xampp\php；C:\xampp\mysql\bin；  
 **方法二：**  
      1. 下载安装[composer]( https://getcomposer.org/Composer-Setup.exe), 安装目录为C:\Users\[yourusername]\AppData\Roaming\Composer；在命令提示符下 输入composer -V 如果显示版本号表示成功；  
      1. 安装drush `composer global require drush/drush:dev-master`  ;在命令提示符下 输入drush status;如果没有享受信息需要配置系统环境path变量 C:/Users/[user name]/AppData/Roaming/Composer/vendor/drush/drush；  
